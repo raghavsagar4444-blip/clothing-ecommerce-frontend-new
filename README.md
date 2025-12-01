@@ -1,70 +1,110 @@
-# Getting Started with Create React App
+# 🛍️ Clothing E-commerce Store — MERN Full Stack Project
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A fully deployed Clothing E-commerce Application built using the MERN stack with JWT Authentication, Cart functionality, and Cloud Database.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🌍 Live Demo
 
-### `npm start`
+| Service | URL |
+|--------|-----|
+| **Frontend (Vercel)** | https://clothing-ecommerce-frontend-new.vercel.app/ |
+| **Backend (Render)** | https://clothing-ecommerce-backend-3ug1.onrender.com |
+| **Database** | MongoDB Atlas |
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🚀 Tech Stack
 
-### `npm test`
+| Layer | Technology |
+|------|------------|
+| Frontend | React.js, Axios, CSS / Bootstrap |
+| Backend | Node.js, Express.js |
+| Database | MongoDB Atlas |
+| Authentication | JWT Tokens |
+| Deployment | Vercel (Frontend), Render (Backend) |
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## ✨ Features
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+✔ User Signup & Login (JWT Auth)  
+✔ Product Listing  
+✔ Add to Cart  
+✔ Fully Responsive Design  
+✔ Cloud DB + Live APIs  
+✔ MERN Full Stack Architecture
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 📂 Project Structure
 
-### `npm run eject`
+```
+/backend
+/frontend
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## ⚙️ Run Locally
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Clone Repo
+```bash
+git clone <your-repo-url>
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### Backend Setup
+```bash
+cd backend
+npm install
+npm start
+```
 
-## Learn More
+### Frontend Setup
+```bash
+cd frontend
+npm install
+npm start
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Then visit:  
+📍 http://localhost:3000
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+---
 
-### Code Splitting
+## 🔒 Environment Variables (Backend)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Create `.env`:
+```
+MONGO_URI=your-atlas-uri
+JWT_SECRET=your-secret
+PORT=5000
+```
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 📸 Screenshots (Add later)
+Home | Products | Login  
+(Upload images here)
 
-### Making a Progressive Web App
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 🔮 Future Enhancements
 
-### Advanced Configuration
+- Payment Gateway Integration  
+- Wishlist Feature  
+- Admin Panel  
+- Product Search + Filters  
+- Ratings & Reviews  
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+---
 
-### Deployment
+## 👨‍💻 Author
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+**Raghav Sagar**  
+Internship Project Submission  
+LinkedIn: (add your link here)
 
-### `npm run build` fails to minify
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+⭐ Give a star if you like this project!
